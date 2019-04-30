@@ -1,4 +1,8 @@
-## 0.8.0 M8 (Not yet released)
+## 0.8.0 GA (Not yet released)
+
+## 0.8.0 RC1 (Not yet released)
+
+## 0.8.0 M8 (Not yet released, May 9)
 
 * Categorized R2DBC Exception hierarchy
 * Streaming support for `Blob` and `Clob` types
