@@ -1,6 +1,11 @@
 ## 0.8.0 GA (Not yet released)
 
-## 0.8.0 RC1 (Not yet released)
+## 0.8.0 RC1
+
+* Positional and named parameter binding/value retrieval in Statement respective Row.
+* Vendor-independent connection validation.
+* Connection metadata exposing details about the connected database.
+* Specification for Auto-Commit and IsolationLevel behavior.
 
 ## 0.8.0 M8
 
