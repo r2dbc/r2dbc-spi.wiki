@@ -1,4 +1,4 @@
-## 0.8.0 GA (Not yet released)
+## 0.8.0 GA (Dec 2. 2019)
 
 ## 0.8.0 RC1
 
