@@ -4,7 +4,10 @@
 
 ## 0.9.0 M1
 
-## 0.8.0 GA (Dec 2. 2019)
+* Extended transaction definitions
+* Improved bind-parameter declaration
+
+## 0.8.0 GA (Dec 2, 2019)
 
 ## 0.8.0 RC1
 
