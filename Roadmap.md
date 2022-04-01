@@ -1,6 +1,14 @@
+## 1.0 GA
+
+* Refine `Result.getRowsUpdated()` to return `Long`
+* Remove `RowMetadata.getColumns()` method
+
 ## 0.9.0 GA
 
 ## 0.9.0 RC1
+
+* Timeout configuration methods
+* Stored Procedures consumption (`Readable`, Segments)
 
 ## 0.9.0 M1
 
